@@ -1,0 +1,54 @@
+{
+  "projects": [
+    {
+      "id": "5add",
+      "name": "Criar Site de Loja Pet Shoop",
+      "budget": "369",
+      "category": "Desenvolvimento",
+      "cost": 0,
+      "services": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    },
+    {
+      "id": "5",
+      "name": "Marketing"
+    },
+    {
+      "id": "6",
+      "name": "Suporte"
+    },
+    {
+      "id": "7",
+      "name": "Pesquisa e Inovação"
+    },
+    {
+      "id": "8",
+      "name": "Financeiro"
+    },
+    {
+      "id": "9",
+      "name": "Operações"
+    },
+    {
+      "id": "10",
+      "name": "Qualidade"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+
+
+.edit_btn {
+  background-color: #4CAF50; /* Verde elegante */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none; /* se usar como <Link> */
+  display: inline-block;
+}
+
+.edit_btn:hover {
+  background-color: #45a049; /* Verde mais escuro no hover */
+  transform: translateY(-2px); /* Efeito "sobe" */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.edit_btn:active {
+  transform: translateY(0); /* Volta ao normal no clique */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.project_details{
+  padding: 2em;
+}
+
+
+.project_details h1,
+.project_details h2,
+.project_details p{
+  margin-bottom: 0.5em;
+}
+
+
+.project_details h1{
+  background-color: #050000;
+  color: #8a8988;
+  padding: 0.4em;
+}

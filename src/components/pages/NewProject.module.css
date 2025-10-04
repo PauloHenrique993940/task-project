@@ -1,0 +1,20 @@
+.newproject_container{
+  margin-top: 100px;
+  width: 700px;
+  
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.newproject_container h1{
+  margin-bottom: 0.5em;
+}
+
+
+.newproject_container p {
+  color: #7b7b7b;
+}
+
+.icon {
+  color: #f2b400; /* Dourado que combina com o Task-Project */
+}

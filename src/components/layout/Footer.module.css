@@ -1,0 +1,41 @@
+.footer {
+  background-color: #0d1117; /* Fundo igual ao navbar */
+  color: #e6edf3;            /* Texto principal */
+  padding: 2.5em 1em;
+  text-align: center;
+  border-top: 1px solid #30363d; /* Linha sutil para separar */
+}
+
+.social_list {
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social_list li {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social_list li:hover {
+  color: #1f6feb; /* Azul de destaque como no navbar */
+  transform: scale(1.2);
+}
+
+.social_list svg {
+  font-size: 1.7em;
+  cursor: pointer;
+}
+
+.copy_right {
+  margin-top: 1.8em;
+  font-size: 0.95rem;
+  color: #8b949e; /* Tom secundário elegante */
+}
+
+.copy_right span {
+  font-weight: bold;
+  color: #1f6feb; /* Azul de destaque */
+}

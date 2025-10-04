@@ -1,0 +1,58 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d1117; /* Fundo escuro principal */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  padding: 1em 2em;
+  border-bottom: 1px solid #30363d; /* Borda sutil para definição */
+}
+
+.navbar img {
+  width: 100px;
+  filter: brightness(0.9); /* Deixa o logo mais harmonioso no fundo escuro */
+  transition: filter 0.3s ease;
+}
+
+.navbar img:hover {
+  filter: brightness(1.1);
+}
+
+.list {
+  display: flex;
+  list-style-type: none;
+  align-items: center;
+  gap: 1.5em;
+  margin: 0;
+  padding: 0;
+}
+
+.item a {
+  color: #e6edf3; /* Texto claro */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.item a:hover {
+  color: #1f6feb; /* Azul de destaque da Home */
+  border-bottom: 2px solid #1f6feb; /* Linha elegante no hover */
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 1em;
+  }
+
+  .list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1em;
+    width: 100%;
+    margin-top: 0.5em;
+  }
+}
